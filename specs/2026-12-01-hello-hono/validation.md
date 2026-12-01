@@ -9,7 +9,10 @@ The work may merge when all of the following are true:
 - `GET /` returns an HTTP 200 response.
 - The response uses an HTML content type and contains a rendered AgentClinic home page.
 - The rendered page includes "AgentClinic" and welcoming clinic copy.
-- The page does not imply database-backed features or require navigation, styling, or interaction.
+- The rendered page uses header, main, and footer regions and links to `/styles.css`.
+- The implementation has separate source files for the header, main, and footer components.
+- `GET /styles.css` returns an HTTP 200 response with a CSS content type.
+- The page does not imply database-backed features or require later-phase navigation or interactions.
 - A lightweight automated route test passes, if test tooling can be added without introducing unrelated complexity.
 - No database, dashboard shell, or later-phase feature is included.
 
@@ -21,8 +24,9 @@ The work may merge when all of the following are true:
 2. Start the application with the project's documented development or runtime command.
 3. Request the root route:
    - `curl -i http://localhost:<port>/`
-4. Confirm the response status is `200`, the content type identifies HTML, and the body contains valid page markup with "AgentClinic" and brief welcoming copy.
-5. Run the route test command if one is added.
+4. Confirm the root response status is `200`, the content type identifies HTML, and the body contains valid page markup with "AgentClinic", brief welcoming copy, header/main/footer regions, and a stylesheet link.
+5. Request `/styles.css` and confirm it returns CSS with an HTTP `200` response.
+6. Run the route test command if one is added.
 
 ## Success Signal
 

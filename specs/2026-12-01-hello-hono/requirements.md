@@ -9,12 +9,13 @@ Implement Phase 1 of the roadmap: start a minimal Hono server and provide one ro
 - The home page must identify the product by name as "AgentClinic".
 - The home page should contain brief, welcoming copy that reflects the clinic's purpose.
 - The implementation must use TypeScript and Hono.
+- The server-rendered page must use a main layout component composed from header, main, and footer subcomponents.
+- The header, footer, and main components must each live in their own source file.
+- The page must link to a CSS stylesheet and the server must serve that stylesheet.
 - Keep the implementation limited to this phase.
 
 ## Exclusions
 
-- Do not add a shared dashboard layout or navigation.
-- Do not add CSS or responsive styling.
 - Do not add SQLite or database migrations.
 - Do not add agent, ailment, therapy, or appointment features.
 - Do not introduce Next.js or another application framework.
@@ -23,8 +24,10 @@ Implement Phase 1 of the roadmap: start a minimal Hono server and provide one ro
 
 - Server-side HTML is acceptable for the initial page.
 - The page may remain minimal, using a page title and brief welcome content.
+- The layout may include a minimal header and footer but does not need later-phase dashboard navigation.
+- Basic CSS is acceptable for the initial layout.
 - The page does not need navigation, product data, or interactive controls.
-- The route handler and application state must remain typed.
+- The route handlers, layout components, and application state must remain typed.
 - Dependencies should be added with the existing Node.js package workflow.
 
 ## Context

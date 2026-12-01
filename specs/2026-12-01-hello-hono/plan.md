@@ -11,16 +11,19 @@
 3. **Implement the root route**
    - Add `GET /`.
    - Return server-rendered HTML for a minimal AgentClinic home page.
-   - Keep the response self-contained and free of dashboard layout, database, or unrelated feature dependencies.
+   - Use a typed layout component and keep the implementation free of database or unrelated feature dependencies.
 
 4. **Create the minimal AgentClinic home page**
    - Include the "AgentClinic" product name in the page title or heading.
    - Add brief, welcoming copy that describes the clinic as a place for AI agents and their staff to access care information.
-   - Keep the markup simple and omit shared navigation, styling, product data, and interactions that belong to later phases.
+   - Compose the page through a main layout component containing header, main, and footer subcomponents.
+   - Keep the header, footer, and main components in their own source files.
+   - Add and link a lightweight stylesheet; omit product data and interactions that belong to later phases.
 
 5. **Add lightweight route verification**
    - Add a focused automated test or test harness if the existing setup supports it.
-   - Assert the root route's success status and that the response contains rendered HTML with the AgentClinic name.
+   - Assert the root route's success status, layout regions, linked stylesheet, and rendered AgentClinic name.
+   - Assert that the stylesheet route returns CSS successfully.
 
 6. **Run final project checks**
    - Build the TypeScript project.
