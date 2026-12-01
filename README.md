@@ -1,5 +1,24 @@
 # AgentClinic
 
+A minimal Hono server for the AgentClinic project.
+
+## Development
+
+```sh
+npm install
+npm run dev
+```
+
+Open `http://localhost:3000/`.
+
+## Checks
+
+```sh
+npm run build
+npm test
+npm start
+```
+
 ## Input from stakeholders
 
 - Mary in engineering wants a reliable site with a popular stack based on TypeScript, giving agents and staff a dashboard for easy access.
