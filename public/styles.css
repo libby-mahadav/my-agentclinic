@@ -1,0 +1,28 @@
+:root {
+  color: #17202a;
+  background: #f7fafc;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+}
+
+header,
+main,
+footer {
+  padding: 1rem 2rem;
+}
+
+header,
+footer {
+  background: #e8f3f7;
+}
+
+.brand {
+  margin: 0;
+  font-weight: 700;
+}
