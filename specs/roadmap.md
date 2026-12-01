@@ -1,28 +1,46 @@
 # Implementation Roadmap
 
-## Phase 1: Dashboard Shell
+## Phase 1: Hello Hono
 
-- Establish the Hono application structure and server-rendered dashboard layout
-- Acceptance: the dashboard renders in a modern browser with clear navigation
+- Start a minimal Hono server with one route that returns an HTML page.
+- Acceptance: requesting `/` returns a successful response containing a rendered page.
 
-## Phase 2: Agent Profiles and Ailments
+## Phase 2: Dashboard Shell
 
-- Add representative agent records
-- Add ailments and agent status information
-- Acceptance: staff can identify each agent and understand their current ailment
+- Add a shared page layout, basic navigation, and stylesheet.
+- Acceptance: the home page uses the shared layout and its navigation links load valid pages.
 
-## Phase 3: Therapy Catalog
+## Phase 3: SQLite Foundation
 
-- Add therapies available at AgentClinic
-- Acceptance: therapies are discoverable and show concise care details
+- Connect the server to SQLite and establish the initial schema and migration approach.
+- Acceptance: the server can initialize the database and pass a basic read/write check.
 
-## Phase 4: Appointment Booking
+## Phase 4: Agent Records
 
-- Add a usable appointment booking flow
-- Acceptance: staff or agents can choose an appointment and see it reflected in the dashboard
+- Add agent data storage and a dashboard list of agents.
+- Acceptance: agents can be read from SQLite and displayed on the dashboard.
 
-## Phase 5: Responsive Polish and Verification
+## Phase 5: Agent Ailments
 
-- Refine the interface across browser sizes
-- Run build and lightweight automated checks
-- Acceptance: the application builds successfully and remains usable on desktop and mobile
+- Add ailment records and show each agent's ailments on their profile.
+- Acceptance: an agent profile displays its associated ailments from SQLite.
+
+## Phase 6: Therapy Catalog
+
+- Add therapy data storage and a page listing available therapies.
+- Acceptance: the catalog displays therapies read from SQLite.
+
+## Phase 7: Appointment Availability
+
+- Add appointment availability and show bookable times.
+- Acceptance: users can view available appointment times for a therapy.
+
+## Phase 8: Appointment Booking
+
+- Add booking submission and persist appointments in SQLite.
+- Acceptance: a valid booking is saved and appears in the appointment view; unavailable times cannot be double-booked.
+
+## Phase 9: Responsive Polish and Verification
+
+- Refine responsive layouts, accessibility, and automated checks.
+- Acceptance: key pages work at desktop and mobile sizes, and the build and relevant automated tests pass.
