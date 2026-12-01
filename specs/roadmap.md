@@ -2,6 +2,8 @@
 
 ## Phase 1: Hello Hono
 
+**Status: Complete**
+
 - Start a minimal Hono server with one route that returns an HTML page.
 - Acceptance: requesting `/` returns a successful response containing a rendered page.
 
